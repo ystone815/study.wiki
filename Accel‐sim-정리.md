@@ -4,6 +4,8 @@
 대규모 GPU Node들의 동작 모델링
 Accel-sim보다는 상위 추상화 되어 있음
 
+
+
 ### Accel-Sim
 <img width="1120" height="525" alt="image" src="https://github.com/user-attachments/assets/f828732d-d2b8-4ad8-9a02-6762e863e367" />
 
@@ -14,11 +16,19 @@ GPGPU-Sim : University of British Columbia)의 Tor M. Aamodt 교수
 Accel-Sim : Tor M. Aamodt 교수와 퍼듀 대학교(Purdue University)의 Timothy G. Rogers 교수 협업
 
 
+
 ### GPU Job 분배 순서
 
+
+
 ### Warp내 Thread들의 SIMT 동작 방식
-AI 활용 설정
-사진 설명을 입력하세요.
+<img width="705" height="794" alt="image" src="https://github.com/user-attachments/assets/53846943-1d31-4804-82ce-c3cd0759f53c" />
+
+<img width="654" height="946" alt="image" src="https://github.com/user-attachments/assets/afe2c48a-c62e-4fa6-8c62-51cac58ac126" />
+
+다른 Function을 수행하려면 분기가 발생함
+
+
 
 
 AI 활용 설정
