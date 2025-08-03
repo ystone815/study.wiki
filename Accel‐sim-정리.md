@@ -29,15 +29,15 @@ Accel-Sim : Tor M. Aamodt 교수와 퍼듀 대학교(Purdue University)의 Timot
 다른 Function을 수행하려면 분기가 발생함
 
 
+### SIMT와 다른 Function 실행
+<img width="650" height="729" alt="image" src="https://github.com/user-attachments/assets/c621a0fa-50a6-46e2-98da-4363238aa34c" />
 
-
-AI 활용 설정
-다른 Function을 수행하려면 분기가 발생함
-
-SIMT와 다른 Function 실행
-AI 활용 설정
 Function 안에서 분기를 해버리면 성능 저하가 생김
 
-AI 활용 설정
+<img width="773" height="682" alt="image" src="https://github.com/user-attachments/assets/985d3733-c743-40b7-9f08-cdc4b0771238" />
+
 따라서 Warp별로 다른 Function을 할당하는게 가장 효과적
+
+
+
 
