@@ -1,4 +1,4 @@
-## Astra-sim
+#### Astra-sim
 
 <img width="773" height="408" alt="image" src="https://github.com/user-attachments/assets/57969d73-945f-41e0-bc5c-f1d72362bd76" />
 대규모 GPU Node들의 동작 모델링
